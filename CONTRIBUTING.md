@@ -23,12 +23,12 @@ Search `题名` in [screening.csv](screening.csv) first. This file covers the co
 
 Official acceptance records · 官方录用记录　[ICLR proceedings](https://proceedings.iclr.cc/paper_files/paper/2026) · [ICML proceedings](https://proceedings.mlr.press/v306/) · [NeurIPS program](https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json)
 
-For a wording fix, edit the relevant note. If inclusion, topic or reading depth changes, flag the corresponding entries in the screening table and index. Rebuild the [English catalog](catalog.en.md) and [Chinese catalog](catalog.md) from the updated index. The two reading depths are `摘要阅读` (abstract) and `全文精读` (full text). If changed counts or findings affect both languages, update both editions of the [English README](README.md) / [中文导读](README.zh-CN.md) or [English report](research-report.en.md) / [中文报告](research-report.md), wherever the claim appears.
+For a wording fix, edit the relevant note. For changes to inclusion, topic, or reading depth, update the [screening log](screening.csv) and [paper index](index.csv) as applicable. Use `摘要阅读` for an abstract-based note or `全文精读` for a full-text note. Use the paper ID as the Markdown filename so readers can link to the note. Sync affected counts and results across the [English README](README.md) and [中文导读](README.zh-CN.md), or the [English report](research-report.en.md) and [中文报告](research-report.md).
 
-改一句笔记通常只需动该篇。若改变收录状态、主题或阅读深度，请指出筛选表、索引和目录中受影响的记录。“摘要阅读”和“全文精读”反映实际读到的材料。收录数或引用的研究结果有变时，请同步更新中英文导读或报告中引用它的段落。只方便写一种语言时，在 issue 或 PR 里标出另一处即可。
+改一句笔记通常只需动该篇。收录状态、主题或阅读深度有变时，按需更新筛选记录和论文索引。用“摘要阅读”和“全文精读”标明总结所依据的材料。Markdown 文件名沿用论文 ID，方便读者引用。收录数或引用的研究结果有变时，更新中英文对应的导读或报告。只方便写一种语言时，可在 issue 或 PR 里标出另一处。
 
 ## Checking a change · 检查修改
 
-After editing `index.csv`, run `python scripts/update_catalog.py` to rebuild the [English](catalog.en.md) and [Chinese](catalog.md) catalogs. Run `python scripts/check_collection.py` and `python scripts/update_catalog.py --check` before submitting. These commands use only the Python standard library.
+Run `python scripts/update_catalog.py` after editing the index or adding a note. It updates the [topic catalogs](catalog.en.md), [venue catalogs](papers/README.md), [full-text list](catalog/full-text.md), [English CSV](index.en.csv), and note navigation. Then run `python scripts/check_collection.py` and `python scripts/update_catalog.py --check`. These commands use only the Python standard library.
 
-修改 `index.csv` 后运行 `python scripts/update_catalog.py`，同时生成中英文目录。提交前运行上面两项检查，核对索引、笔记、链接和两种语言的目录。
+修改索引或新增笔记后，运行 `python scripts/update_catalog.py`，同步主题目录、会议题名目录、全文阅读列表、英文 CSV 和笔记导航。提交前运行上面两项检查。

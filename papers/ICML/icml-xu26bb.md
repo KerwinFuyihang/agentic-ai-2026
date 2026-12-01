@@ -10,4 +10,5 @@ TIPEX 区分并行尝试多个完整解与在同一解内部并行完成子任�
 
 [会议论文页](https://proceedings.mlr.press/v306/xu26bb.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/inference-and-systems.md) · [ICML 论文 / papers](README.md)

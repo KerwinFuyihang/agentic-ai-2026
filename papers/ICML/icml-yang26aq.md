@@ -10,4 +10,5 @@ CodeClash 让代码智能体参加多轮竞赛，持续修改代码库以改善�
 
 [会议论文页](https://proceedings.mlr.press/v306/yang26aq.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/software-engineering.md) · [ICML 论文 / papers](README.md)

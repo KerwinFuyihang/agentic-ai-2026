@@ -10,4 +10,5 @@ ToM-SWE 对用户意图与历史互动建模。在带用户模拟器的有状态
 
 [会议论文页](https://proceedings.mlr.press/v306/zhou26f.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/software-engineering.md) · [ICML 论文 / papers](README.md)

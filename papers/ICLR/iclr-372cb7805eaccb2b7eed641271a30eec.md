@@ -10,4 +10,5 @@ TokMem 将可复用流程编译为单个可训练记忆 token，冻结底座并�
 
 [会议论文页](https://proceedings.iclr.cc/paper_files/paper/2026/hash/372cb7805eaccb2b7eed641271a30eec-Abstract-Conference.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/memory-and-context.md) · [ICLR 论文 / papers](README.md)

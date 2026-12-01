@@ -10,4 +10,5 @@ TimeClaw 将时间序列分析中的执行尝试依次比较、蒸馏并重新�
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/153295)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/scientific-research.md) · [NeurIPS 论文 / papers](README.md)

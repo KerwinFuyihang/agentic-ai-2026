@@ -10,4 +10,5 @@ Stratified GRPO 按搜索轨迹结构分层做优势归一化，以减少不同�
 
 [会议论文页](https://proceedings.mlr.press/v306/zhu26f.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/search-and-evidence.md) · [ICML 论文 / papers](README.md)

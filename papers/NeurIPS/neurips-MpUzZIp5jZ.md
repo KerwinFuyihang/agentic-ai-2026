@@ -10,4 +10,5 @@ EvoCUA 把合成经验生成与电脑操作策略优化组成迭代循环，报�
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/153228)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/web-and-desktop.md) · [NeurIPS 论文 / papers](README.md)

@@ -10,4 +10,5 @@ NL2Repo-Bench 给出空目录和一份需求说明，要求代理规划架构、
 
 [会议论文页](https://proceedings.mlr.press/v306/ding26j.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/software-engineering.md) · [ICML 论文 / papers](README.md)

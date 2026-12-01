@@ -10,4 +10,5 @@ HILA 用带成本的奖励训练多智能体决定何时交给人处理，并在
 
 [会议论文页](https://proceedings.iclr.cc/paper_files/paper/2026/hash/688964ef60e83fb3c3efebdffe2f06f7-Abstract-Conference.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/human-agent-collaboration.md) · [ICLR 论文 / papers](README.md)

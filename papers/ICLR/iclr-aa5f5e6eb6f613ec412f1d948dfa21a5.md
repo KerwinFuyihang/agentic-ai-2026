@@ -10,4 +10,5 @@ Darwin Gödel Machine 让编码智能体修改自己的程序，用编程基准�
 
 [会议论文页](https://proceedings.iclr.cc/paper_files/paper/2026/hash/aa5f5e6eb6f613ec412f1d948dfa21a5-Abstract-Conference.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/software-engineering.md) · [ICLR 论文 / papers](README.md)

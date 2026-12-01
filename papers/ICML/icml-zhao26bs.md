@@ -10,4 +10,5 @@ AMA-Bench 以状态、行动、观察和工具输出构造长轨迹，评测智�
 
 [会议论文页](https://proceedings.mlr.press/v306/zhao26bs.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/memory-and-context.md) · [ICML 论文 / papers](README.md)

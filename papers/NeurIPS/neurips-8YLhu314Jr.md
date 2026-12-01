@@ -10,4 +10,5 @@ CoE-Agent 让患者与医生两个策略共同演化，通过交互图优化连�
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/155085)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/scientific-research.md) · [NeurIPS 论文 / papers](README.md)

@@ -10,4 +10,5 @@ GLOVE 在环境变化时核对智能体所存记忆与当前环境，为已有�
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/154884)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/memory-and-context.md) · [NeurIPS 论文 / papers](README.md)

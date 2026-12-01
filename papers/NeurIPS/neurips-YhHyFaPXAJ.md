@@ -10,4 +10,5 @@ MiRA 用经过校准的子目标向网页行动提供阶段性奖励，Gemma3-12
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/151697)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/web-and-desktop.md) · [NeurIPS 论文 / papers](README.md)

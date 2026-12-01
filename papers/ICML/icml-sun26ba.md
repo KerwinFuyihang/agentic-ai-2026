@@ -10,4 +10,5 @@ AgentHijack 测量正常环境变化对桌面智能体的影响，并以额外�
 
 [会议论文页](https://proceedings.mlr.press/v306/sun26ba.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/web-and-desktop.md) · [ICML 论文 / papers](README.md)

@@ -10,4 +10,5 @@ UKA 显式估计对用户需要的不确定性，在支持性对话中据此选�
 
 [会议论文页](https://proceedings.mlr.press/v306/xu26f.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/human-agent-collaboration.md) · [ICML 论文 / papers](README.md)

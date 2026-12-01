@@ -10,4 +10,5 @@ Agent0-VL 用可执行视觉工具帮助模型生成并核查自身推理，在�
 
 [会议论文页](https://proceedings.mlr.press/v306/liu26fa.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/embodied-action.md) · [ICML 论文 / papers](README.md)

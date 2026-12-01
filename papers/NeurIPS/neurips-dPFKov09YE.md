@@ -10,4 +10,5 @@ OAT 用成功轨迹训练单类模型，以偏离成功动力学的程度定位�
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/151046)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/evaluation-and-study-design.md) · [NeurIPS 论文 / papers](README.md)

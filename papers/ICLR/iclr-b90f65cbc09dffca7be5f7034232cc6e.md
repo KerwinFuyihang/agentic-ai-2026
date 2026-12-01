@@ -10,4 +10,5 @@ EnConda-bench 对软件环境配置轨迹分阶段评价，区分规划、诊断
 
 [会议论文页](https://proceedings.iclr.cc/paper_files/paper/2026/hash/b90f65cbc09dffca7be5f7034232cc6e-Abstract-Conference.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/software-engineering.md) · [ICLR 论文 / papers](README.md)

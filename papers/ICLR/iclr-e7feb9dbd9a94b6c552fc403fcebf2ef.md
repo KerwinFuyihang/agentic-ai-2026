@@ -10,4 +10,5 @@ SWE-RM 从代码修改中估计补丁质量，免去每次候选都执行测试�
 
 [会议论文页](https://proceedings.iclr.cc/paper_files/paper/2026/hash/e7feb9dbd9a94b6c552fc403fcebf2ef-Abstract-Conference.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/software-engineering.md) · [ICLR 论文 / papers](README.md)

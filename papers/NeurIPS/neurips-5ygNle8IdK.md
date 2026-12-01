@@ -10,4 +10,5 @@ Articraft 用语言模型智能体生成带活动关节的三维资产，报告�
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/155396)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/tools-and-workflows.md) · [NeurIPS 论文 / papers](README.md)

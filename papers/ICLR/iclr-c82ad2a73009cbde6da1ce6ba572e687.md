@@ -10,4 +10,5 @@ EHR-ChatQA 将电子病历查询拆成向用户澄清、匹配用户用语与数
 
 [会议论文页](https://proceedings.iclr.cc/paper_files/paper/2026/hash/c82ad2a73009cbde6da1ce6ba572e687-Abstract-Conference.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/tools-and-workflows.md) · [ICLR 论文 / papers](README.md)

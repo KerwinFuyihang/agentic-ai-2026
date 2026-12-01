@@ -10,4 +10,5 @@ DeepHA 用抽象技能指导细粒动作，在 Minecraft 八百多项任务上�
 
 [会议论文页](https://proceedings.mlr.press/v306/wang26dn.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/embodied-action.md) · [ICML 论文 / papers](README.md)

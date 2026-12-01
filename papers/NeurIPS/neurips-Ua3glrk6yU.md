@@ -10,4 +10,5 @@ ClawBenchPro 在 43 个领域、约千个样本上比较智能体运行框架，
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/139365)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/evaluation-and-study-design.md) · [NeurIPS 论文 / papers](README.md)

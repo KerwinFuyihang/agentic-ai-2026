@@ -10,4 +10,5 @@ EduVisBench 评估不同难度的教育可视化任务。EduVisAgent 以多个�
 
 [会议论文页](https://proceedings.iclr.cc/paper_files/paper/2026/hash/65ccdfe02045fa0b823c5fa7ffd56b66-Abstract-Conference.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/multi-agent-cooperation.md) · [ICLR 论文 / papers](README.md)

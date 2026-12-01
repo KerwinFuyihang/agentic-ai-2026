@@ -10,4 +10,5 @@ PARoG 让模型在知识图上先规划、再回答并修订，试图缓解模�
 
 [会议论文页](https://proceedings.iclr.cc/paper_files/paper/2026/hash/2bb5ad76b4f1efeed5a6afde40476614-Abstract-Conference.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/search-and-evidence.md) · [ICLR 论文 / papers](README.md)

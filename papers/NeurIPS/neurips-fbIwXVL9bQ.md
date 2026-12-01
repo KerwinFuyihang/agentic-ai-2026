@@ -10,4 +10,5 @@ DODGE-IT 将碰撞作为独立反馈，与任务成功信号一起用于 VLA 策
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/150761)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/safety-and-privacy.md) · [NeurIPS 论文 / papers](README.md)

@@ -10,4 +10,5 @@ GAM 将动作中的时空结构拆开，用适合几何变换的表示组织训�
 
 [会议论文页](https://proceedings.mlr.press/v306/lyu26a.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/embodied-action.md) · [ICML 论文 / papers](README.md)

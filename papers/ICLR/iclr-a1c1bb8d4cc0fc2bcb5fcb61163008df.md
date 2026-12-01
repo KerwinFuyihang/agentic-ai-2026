@@ -10,4 +10,5 @@ M2CL 为每个讨论成员学习上下文生成器，在不同轮次整理和更
 
 [会议论文页](https://proceedings.iclr.cc/paper_files/paper/2026/hash/a1c1bb8d4cc0fc2bcb5fcb61163008df-Abstract-Conference.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/multi-agent-cooperation.md) · [ICLR 论文 / papers](README.md)

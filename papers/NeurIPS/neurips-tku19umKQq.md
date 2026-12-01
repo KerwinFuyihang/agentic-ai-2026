@@ -10,4 +10,5 @@ TwinRouterBench 结合静态和真实动态两条测试路径，评价代理逐�
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/138963)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/evaluation-and-study-design.md) · [NeurIPS 论文 / papers](README.md)

@@ -10,4 +10,5 @@ DriftBench 在多轮科研构思中施加修改压力，检验智能体能否持
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/139701)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/evaluation-and-study-design.md) · [NeurIPS 论文 / papers](README.md)

@@ -10,4 +10,5 @@ Sentinel-VLA 加入持续监测执行状态的组件，按实际进展触发动�
 
 [会议论文页](https://proceedings.mlr.press/v306/li26fm.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/embodied-action.md) · [ICML 论文 / papers](README.md)

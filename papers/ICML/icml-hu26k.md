@@ -10,4 +10,5 @@ Faithful-Agent 让移动界面代理在缺乏视觉证据时学会停下，并�
 
 [会议论文页](https://proceedings.mlr.press/v306/hu26k.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/web-and-desktop.md) · [ICML 论文 / papers](README.md)

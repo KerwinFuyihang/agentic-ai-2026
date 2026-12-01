@@ -10,4 +10,5 @@ NL-PDDL 将自然语言知识与面向目标的回归规划结合，处理具身
 
 [会议论文页](https://proceedings.iclr.cc/paper_files/paper/2026/hash/d7c7b6f2e4ad3f56b85eaae765016d3a-Abstract-Conference.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/planning-and-action.md) · [ICLR 论文 / papers](README.md)

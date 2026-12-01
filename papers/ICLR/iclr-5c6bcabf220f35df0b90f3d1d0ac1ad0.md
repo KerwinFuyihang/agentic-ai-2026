@@ -10,4 +10,5 @@ TMoW 在测试时混合多个世界模型，以对象到场景的多粒度相似
 
 [会议论文页](https://proceedings.iclr.cc/paper_files/paper/2026/hash/5c6bcabf220f35df0b90f3d1d0ac1ad0-Abstract-Conference.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/planning-and-action.md) · [ICLR 论文 / papers](README.md)

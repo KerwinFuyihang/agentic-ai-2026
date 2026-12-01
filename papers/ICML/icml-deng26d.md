@@ -10,4 +10,5 @@ SWE-Milestone 从提交历史还原相互依赖的开发里程碑，检验代理
 
 [会议论文页](https://proceedings.mlr.press/v306/deng26d.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/software-engineering.md) · [ICML 论文 / papers](README.md)

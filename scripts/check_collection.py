@@ -9,11 +9,15 @@ from functools import lru_cache
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
+from update_catalog import (
+    DEPTH, FULL_TEXT, FULL_TEXT_PAGE, LETTER_GROUPS, TOPIC_CATALOGS, TOPICS, TRACK_EN,
+    VENUES, VENUE_GUIDES, title_group, topic_page, venue_page,
+)
+
 
 ROOT = Path(__file__).resolve().parents[1]
-DEPTHS = {"摘要阅读", "全文精读"}
+DEPTHS = set(DEPTH)
 EXCLUDED = {"初筛排除", "复核后排除"}
-TRACK_EN = {"主轨": "Main", "立场论文": "Position Papers", "评测与数据": "Evaluations & Datasets"}
 DEST = r'(?:<([^>\n]+)>|((?:\\.|[^()\s\\]|\([^()\s]*\))+))'
 LINK = re.compile(r'(?:\]\(\s*|^ {0,3}\[[^]\n]+\]:[ \t]*)' + DEST, re.MULTILINE)
 
@@ -76,7 +80,8 @@ def check_records(screen, index):
         require(not re.search(r"^\*\*(?:思考|我的判断)", note, re.MULTILINE),
                 f"{path}: remove the personal reflection before publishing")
     on_disk = {p.relative_to(ROOT) for p in (ROOT / "papers").rglob("*.md")}
-    same_members(on_disk, paths, "notes on disk vs. index.csv")
+    guides = {Path(name) for name in VENUE_GUIDES}
+    same_members(on_disk, paths | guides, "paper notes and guides on disk")
     return counts, paths
 
 
@@ -129,32 +134,70 @@ def anchors(path):
     return ids
 
 
-def check_documents(paths, counts):
+def check_local_links(name, body):
+    directory = (ROOT / name).parent
+    targets = Counter()
+    for link, fragment in local_links(body):
+        target = (directory / link).resolve() if link else ROOT / name
+        require(target.is_relative_to(ROOT) and target.exists(), f"{name}: broken link to {link}")
+        if fragment and target.suffix == ".md":
+            require(fragment in anchors(target), f"{name}: broken anchor {link}#{fragment}")
+        targets[target.relative_to(ROOT)] += 1
+    return targets
+
+
+def check_documents(paths, counts, index):
     for english, chinese in (("README.md", "README.zh-CN.md"),
-                             ("research-report.en.md", "research-report.md")):
+                             ("research-report.en.md", "research-report.md"), TOPIC_CATALOGS):
         for name, partner in ((english, chinese), (chinese, english)):
             body = (ROOT / name).read_text(encoding="utf-8")
             switch = r"CN|ZH(?:-CN)?|中文|简体中文" if name == english else r"EN|English"
             require(re.search(r"\[(?:" + switch + r")\]\((?:\./)?" + re.escape(partner) + r"\)",
                               body, re.IGNORECASE), f"{name}: missing language switch to {partner}")
-            for link, fragment in set(local_links(body)):
-                target = (ROOT / (link or name)).resolve()
-                require(target.is_relative_to(ROOT) and target.exists(), f"{name}: broken link to {link}")
-                if fragment and target.suffix == ".md":
-                    require(fragment in anchors(target), f"{name}: broken anchor {link}#{fragment}")
+            targets = check_local_links(name, body)
             if name.startswith("README"):
                 check_coverage(name, body, counts)
-    for name in ("catalog.md", "catalog.en.md"):
-        targets = Counter(Path(link) for link, _ in local_links((ROOT / name).read_text(encoding="utf-8"))
-                          if link.startswith("papers/") and link.endswith(".md"))
-        same_members(targets, Counter(paths), f"{name} note links vs. index.csv")
+                csv_path = 'index.en.csv' if name == english else 'index.csv'
+                for entry in (csv_path, VENUE_GUIDES[0], FULL_TEXT_PAGE):
+                    require(targets[Path(entry)], f"{name}: missing browsing entry {entry}")
+            if name in TOPIC_CATALOGS:
+                for number, topic in enumerate(TOPICS, 1):
+                    require(f"topic-{number}" in anchors(ROOT / name), f"{name}: missing anchor topic-{number}")
+                    require(targets[Path(topic_page(topic))] == 1, f"{name}: expected one entry for {topic}")
+
+    pages = defaultdict(list)
+    for row in index.values():
+        path = Path(row['笔记路径'])
+        pages[topic_page(row['主题'])].append(path)
+        pages[venue_page(row['会议'], title_group(row))].append(path)
+        if row['阅读深度'] == FULL_TEXT:
+            pages[FULL_TEXT_PAGE].append(path)
+    for name in (FULL_TEXT_PAGE, *(topic_page(topic) for topic in TOPICS)):
+        pages.setdefault(name, [])
+
+    hub = check_local_links(VENUE_GUIDES[0], (ROOT / VENUE_GUIDES[0]).read_text(encoding='utf-8'))
+    for venue, guide in zip(VENUES, VENUE_GUIDES[1:]):
+        require(hub[Path(guide)] == 1, f"Missing venue guide for {venue}")
+        targets = check_local_links(guide, (ROOT / guide).read_text(encoding='utf-8'))
+        for group in LETTER_GROUPS:
+            page = venue_page(venue, group)
+            require(targets[Path(page)] == int(page in pages), f"{guide}: unexpected links to {page}")
+            pages.setdefault(page, [])
+
+    for name, expected in pages.items():
+        targets = check_local_links(name, (ROOT / name).read_text(encoding='utf-8'))
+        notes = Counter({p: count for p, count in targets.items() if p in paths})
+        same_members(notes, Counter(expected), f"{name} note links vs. index.csv")
+
+    for name in ('CONTRIBUTING.md', *paths):
+        check_local_links(name, (ROOT / name).read_text(encoding='utf-8'))
 
 
 def main():
     screen = read_csv("screening.csv", "会议 赛道 论文ID 题名 筛选结果 会议来源".split())
     index = read_csv("index.csv", "论文ID 会议 赛道 英文题名 作者 主题 细分主题 阅读深度 笔记路径 会议来源".split())
     counts, paths = check_records(screen, index)
-    check_documents(paths, counts)
+    check_documents(paths, counts, index)
     print(f"Verified {len(screen):,} screening records and {len(index):,} indexed papers and notes.")
 
 

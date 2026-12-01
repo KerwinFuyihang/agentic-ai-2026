@@ -10,4 +10,5 @@ Visual Attentive Prompting 用少量参考图片让冻结的 VLA 找到用户指
 
 [会议论文页](https://proceedings.mlr.press/v306/lee26ax.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/embodied-action.md) · [ICML 论文 / papers](README.md)

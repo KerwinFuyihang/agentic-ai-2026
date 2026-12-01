@@ -10,4 +10,5 @@ VLA-ATTC 用相对动作评估器决定何时追加采样，并以自动构造�
 
 [会议论文页](https://proceedings.mlr.press/v306/li26fl.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/embodied-action.md) · [ICML 论文 / papers](README.md)

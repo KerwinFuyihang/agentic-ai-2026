@@ -10,4 +10,5 @@ SWE-fficiency 从真实仓库的性能改进记录构建可执行负载和专家
 
 [会议论文页](https://proceedings.mlr.press/v306/ma26l.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/software-engineering.md) · [ICML 论文 / papers](README.md)

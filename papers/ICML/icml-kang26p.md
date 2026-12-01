@@ -10,4 +10,5 @@ AgentSteerTTS 分离复合语音要求中的不同意图，以多智能体闭环
 
 [会议论文页](https://proceedings.mlr.press/v306/kang26p.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/multi-agent-cooperation.md) · [ICML 论文 / papers](README.md)

@@ -10,4 +10,5 @@ SciConBench 用约 9,210 项系统综述问题及专家结论考查开放式证�
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/139077)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/search-and-evidence.md) · [NeurIPS 论文 / papers](README.md)

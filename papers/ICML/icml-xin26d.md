@@ -10,4 +10,5 @@ BFS-Prover-V2 同时扩展训练时的策略迭代与测试时的多智能体证
 
 [会议论文页](https://proceedings.mlr.press/v306/xin26d.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/planning-and-action.md) · [ICML 论文 / papers](README.md)

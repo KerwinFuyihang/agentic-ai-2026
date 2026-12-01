@@ -10,4 +10,5 @@ GroundCUA 来自专家桌面演示，GroundNext 用它训练界面定位。作�
 
 [会议论文页](https://proceedings.iclr.cc/paper_files/paper/2026/hash/0961fffb7adb81388b9b24ab6a3ff7ab-Abstract-Conference.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/web-and-desktop.md) · [ICLR 论文 / papers](README.md)

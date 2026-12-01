@@ -10,4 +10,5 @@ SpecPrune-VLA 在不训练的情况下按动作阶段与当前上下文分层裁
 
 [会议论文页](https://proceedings.mlr.press/v306/wang26jj.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/embodied-action.md) · [ICML 论文 / papers](README.md)

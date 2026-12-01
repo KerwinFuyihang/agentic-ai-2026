@@ -8,4 +8,5 @@ ICML 2026 · 主研究轨 · 阅读深度：全文。[会议记录](https://proc
 
 LIBERO-Gen 将背景、语言、干扰物、空间位置及动作与物体的组合定义为可独立改变的仿真设置。表 1 中，基础 π0.5 的背景和无关物体组合成功率约为 99%，空间位置组合为 49.2%，动作与物体的任务组合为 21.2%。在指定子集微调后，空间组合为 64.0%，任务组合为 21.2%。
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/embodied-action.md) · [ICML 论文 / papers](README.md)

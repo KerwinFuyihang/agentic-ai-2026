@@ -10,4 +10,5 @@ SRC 把多条候选轨迹一起呈给验证器，利用候选间差异无需重�
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/152566)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/evaluation-and-study-design.md) · [NeurIPS 论文 / papers](README.md)

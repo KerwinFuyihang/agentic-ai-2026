@@ -10,4 +10,5 @@ TimeSeriesExamAgent 结合题目模板和生成智能体，利用医疗、金融
 
 [会议论文页](https://proceedings.iclr.cc/paper_files/paper/2026/hash/8b6dd6597c2edeb9ee62468ccea6f512-Abstract-Conference.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/evaluation-and-study-design.md) · [ICLR 论文 / papers](README.md)

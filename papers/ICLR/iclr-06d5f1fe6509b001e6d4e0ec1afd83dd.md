@@ -10,4 +10,5 @@ LAG 把旧推理日志保存为 KV 缓存，在测试时直接复用。知识和
 
 [会议论文页](https://proceedings.iclr.cc/paper_files/paper/2026/hash/06d5f1fe6509b001e6d4e0ec1afd83dd-Abstract-Conference.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/memory-and-context.md) · [ICLR 论文 / papers](README.md)

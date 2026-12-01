@@ -10,4 +10,5 @@ Web of Agents 主张用最小标准统一智能体发现、消息、交互和状
 
 [会议论文页](https://proceedings.mlr.press/v306/sharma26e.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/evaluation-and-study-design.md) · [ICML 论文 / papers](README.md)

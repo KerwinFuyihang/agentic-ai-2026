@@ -10,4 +10,5 @@ JADE 联合优化多轮检索流程中的规划器和执行器。论文指出，
 
 [会议论文页](https://proceedings.mlr.press/v306/chen26gh.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/planning-and-action.md) · [ICML 论文 / papers](README.md)

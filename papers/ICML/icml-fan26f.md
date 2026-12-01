@@ -10,4 +10,5 @@ XR-1 学习统一的视觉与运动表示，再用跨机器人数据预训练和
 
 [会议论文页](https://proceedings.mlr.press/v306/fan26f.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/embodied-action.md) · [ICML 论文 / papers](README.md)

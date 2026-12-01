@@ -10,4 +10,5 @@ CORRECT 从既往轨迹缓存错误结构，遇到新请求时用这些模式定
 
 [会议论文页](https://proceedings.mlr.press/v306/yu26x.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/multi-agent-cooperation.md) · [ICML 论文 / papers](README.md)

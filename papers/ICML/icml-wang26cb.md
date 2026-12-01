@@ -10,4 +10,5 @@ HetMedAgent 合并通用语言模型与专科模型意见，遇证据冲突时�
 
 [会议论文页](https://proceedings.mlr.press/v306/wang26cb.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/multi-agent-cooperation.md) · [ICML 论文 / papers](README.md)

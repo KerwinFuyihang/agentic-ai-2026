@@ -10,4 +10,5 @@ Parallel-Synthesis 直接读取多个并行代理产生的 KV 缓存，降低综
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/153005)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/multi-agent-cooperation.md) · [NeurIPS 论文 / papers](README.md)

@@ -10,4 +10,5 @@ PathNavigate 无需训练即可在全切片图像上扫描、搜索与汇总，�
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/154224)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/embodied-action.md) · [NeurIPS 论文 / papers](README.md)

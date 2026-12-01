@@ -10,4 +10,5 @@ OntoPlan 用本体约束的场景表征帮助智能体在大场景规划，以�
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/155199)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/embodied-action.md) · [NeurIPS 论文 / papers](README.md)

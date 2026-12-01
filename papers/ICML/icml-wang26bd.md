@@ -10,4 +10,5 @@ HE-SNR 从 SWE-bench 的训练问题出发，用候选分布中不确定性的�
 
 [会议论文页](https://proceedings.mlr.press/v306/wang26bd.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/software-engineering.md) · [ICML 论文 / papers](README.md)

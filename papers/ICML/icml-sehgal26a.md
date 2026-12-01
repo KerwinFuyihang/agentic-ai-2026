@@ -10,4 +10,5 @@ FormulaCode 在大型真实代码库中评估智能体的多目标优化，除�
 
 [会议论文页](https://proceedings.mlr.press/v306/sehgal26a.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/software-engineering.md) · [ICML 论文 / papers](README.md)

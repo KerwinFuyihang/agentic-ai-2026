@@ -10,4 +10,5 @@ Weasel 依据重要性与多样性筛选离线网页操作轨迹，目标是让�
 
 [会议论文页](https://proceedings.mlr.press/v306/zadeh26a.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/web-and-desktop.md) · [ICML 论文 / papers](README.md)

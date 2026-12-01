@@ -10,4 +10,5 @@ IntentRL 在长程研究开始前主动澄清用户隐含目标，并结合离�
 
 [会议论文页](https://proceedings.mlr.press/v306/luo26p.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/human-agent-collaboration.md) · [ICML 论文 / papers](README.md)

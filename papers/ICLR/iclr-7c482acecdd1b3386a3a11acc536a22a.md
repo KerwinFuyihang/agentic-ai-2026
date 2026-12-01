@@ -10,4 +10,5 @@ CellAgent 将自然语言科学问题转为可执行的单细胞与空间转录�
 
 [会议论文页](https://proceedings.iclr.cc/paper_files/paper/2026/hash/7c482acecdd1b3386a3a11acc536a22a-Abstract-Conference.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/scientific-research.md) · [ICLR 论文 / papers](README.md)

@@ -10,4 +10,5 @@ DeFI 分开预训练前向与逆向动力学：用人类和机器人视频预测
 
 [会议论文页](https://proceedings.iclr.cc/paper_files/paper/2026/hash/793bfa8f8c8db6e33a7ecf410ae573a8-Abstract-Conference.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/embodied-action.md) · [ICLR 论文 / papers](README.md)

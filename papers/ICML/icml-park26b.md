@@ -10,4 +10,5 @@ Iterative RMFT 反复把低遗憾决策轨迹蒸馏进模型，保留模型自�
 
 [会议论文页](https://proceedings.mlr.press/v306/park26b.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/training-and-generalization.md) · [ICML 论文 / papers](README.md)

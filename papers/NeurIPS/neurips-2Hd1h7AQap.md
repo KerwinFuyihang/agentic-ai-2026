@@ -10,4 +10,5 @@ DriveMind 同时保留对路况的多种解释，随新帧更新可信度，并�
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/155869)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/embodied-action.md) · [NeurIPS 论文 / papers](README.md)

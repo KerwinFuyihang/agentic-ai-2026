@@ -10,4 +10,5 @@ TACT 对内部激活进行干预以减少编码代理的无效思考或重复行
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/150484)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/software-engineering.md) · [NeurIPS 论文 / papers](README.md)

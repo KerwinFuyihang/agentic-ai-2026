@@ -10,4 +10,5 @@ Agentic Verifier 主动寻找能区分多个候选程序的测试输入，在五
 
 [会议论文页](https://proceedings.mlr.press/v306/ma26av.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/evaluation-and-study-design.md) · [ICML 论文 / papers](README.md)

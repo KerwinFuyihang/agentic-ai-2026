@@ -10,4 +10,5 @@ HiMAP-Travel 将行程的跨日协调与可并行的每日安排分开。在 Fle
 
 [会议论文页](https://proceedings.mlr.press/v306/bui26b.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/planning-and-action.md) · [ICML 论文 / papers](README.md)

@@ -10,4 +10,5 @@ ExploitGym 在受控环境中区分两项能力：能解释已知软件漏洞，
 
 [会议目录](https://neurips.cc/virtual/2026/loc/sydney/papers.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/safety-and-privacy.md) · [NeurIPS 论文 / papers](README.md)

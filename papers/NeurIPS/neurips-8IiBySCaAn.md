@@ -10,4 +10,5 @@ DREAM 研究智能体记忆受到污染后的修复，借助对记忆的选择�
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/155114)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/safety-and-privacy.md) · [NeurIPS 论文 / papers](README.md)
