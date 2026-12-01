@@ -1,0 +1,13 @@
+# Attack Selection In Agentic AI Control Evaluations Meaningfully Decreases Safety
+
+NeurIPS 2026 · 评测与数据 · 摘要阅读 · 安全、隐私与行为监督
+
+作者：Catherine Ge-Wang, Tyler Crosse, Benjamin Hadad, Joachim Schaeffer, Ram Potham, Tyler Tracy
+
+## 论文总结
+
+作者说明在有限审计预算下，威胁是否发生、何时发生的设定会大幅改变智能体控制评估的结果。
+
+[会议论文页](https://neurips.cc/virtual/2026/poster/139201)
+
+[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)

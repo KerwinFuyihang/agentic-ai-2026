@@ -1,0 +1,13 @@
+# MASTA: A Feedback-Scheduled Multi-Agent System for End-to-End Tamarin Protocol Modeling and Analysis
+
+NeurIPS 2026 · 主轨 · 摘要阅读 · 安全、隐私与行为监督
+
+作者：Yongkang Xiao, Qiyi Deng, Jing Chen, Min Shi, JU MA, Ruiying Du
+
+## 论文总结
+
+MASTA 将协议建模、形式化验证和反馈定位分派给多个角色，使用 Tamarin 检查语法、可达性与安全性质。
+
+[会议论文页](https://neurips.cc/virtual/2026/poster/150586)
+
+[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)

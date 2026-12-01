@@ -1,0 +1,13 @@
+# Toward Interactive Understanding of Code APIs
+
+NeurIPS 2026 · 评测与数据 · 摘要阅读 · 软件开发与代码智能体
+
+作者：Dhananjay Ashok, Jesse Thomason, Jonathan May
+
+## 论文总结
+
+PAU 让模型试用黑盒 Python API 后推断其行为。最强模型仍未理解超过 45% 的测试样例，部分错误伴随过早停止探查。
+
+[会议论文页](https://neurips.cc/virtual/2026/poster/139380)
+
+[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)

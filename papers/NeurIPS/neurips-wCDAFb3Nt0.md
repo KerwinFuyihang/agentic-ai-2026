@@ -1,0 +1,13 @@
+# Learning to Persuade Exposes How Easily LLMs Abandon Correct Beliefs
+
+NeurIPS 2026 · 主轨 · 摘要阅读 · 安全、隐私与行为监督
+
+作者：Nimet Beyza Bozdag, Emre Can Acikgoz, Gokhan Tur, Dilek Hakkani-Tur
+
+## 论文总结
+
+研究以多轮互动测试模型是否放弃原本正确的判断，发现说服效果随被测模型变化很大。在训练对象上很高的成功比例不能直接迁移到其他模型。
+
+[会议论文页](https://neurips.cc/virtual/2026/poster/148639)
+
+[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)

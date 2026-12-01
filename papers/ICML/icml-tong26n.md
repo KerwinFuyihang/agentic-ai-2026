@@ -1,0 +1,13 @@
+# ProactiveLLM: Learning Active Interaction for Streaming Large Language Models
+
+ICML 2026 · 主轨 · 摘要阅读 · 评测方法与研究设计
+
+作者：Junlong Tong, Yao Zhang, Anhao Zhao, Yingqi Fan, Yunpu Ma, Xiaoyu Shen
+
+## 论文总结
+
+ProactiveLLM 用模型内部状态判断部分输入的信息是否已足够，再决定何时主动回应，并用遮蔽训练与自蒸馏学习时机。
+
+[会议论文页](https://proceedings.mlr.press/v306/tong26n.html)
+
+[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)

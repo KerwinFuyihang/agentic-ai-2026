@@ -1,0 +1,13 @@
+# CofactVLA: Deconfounding Vision-Language-Action Models via Counterfactual Intervention
+
+NeurIPS 2026 · 主轨 · 摘要阅读 · 具身行动与多模态感知
+
+作者：Yan Zhang, Yinan Wu, Haoran Duan, Jungong Han
+
+## 论文总结
+
+CofactVLA 用反事实干预降低动作预测对偶然线索的依赖，作者报告在其真实机器人分布外场景中成功率提高 52.3 个百分点。
+
+[会议论文页](https://neurips.cc/virtual/2026/poster/153110)
+
+[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)

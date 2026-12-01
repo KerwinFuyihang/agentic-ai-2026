@@ -1,0 +1,13 @@
+# PROBE: Learning to Audit Policy Compliance in Tool-Using LLM Agents
+
+NeurIPS 2026 · 主轨 · 摘要阅读 · 安全、隐私与行为监督
+
+作者：Kshitij Mishra, Abhijith Sharma, Nils Lukas, Salem Lahlou
+
+## 论文总结
+
+PROBE 训练审计模型，以多轮用户交互评估工具智能体是否遵循既定政策。
+
+[会议论文页](https://neurips.cc/virtual/2026/poster/148145)
+
+[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)

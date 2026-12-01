@@ -1,0 +1,13 @@
+# Natural Language Actor-Critic: Scalable Off-Policy Learning in Language Space
+
+NeurIPS 2026 · 主轨 · 摘要阅读 · 训练、适应与泛化
+
+作者：Joey Hong, Kang Liu, Zhan Ling, Jiecao Chen, Sergey Levine
+
+## 论文总结
+
+NLAC 将价值判断写成自然语言，由生成式批评器指导离策略学习，在网页浏览和多轮工具使用等任务中验证。
+
+[会议论文页](https://neurips.cc/virtual/2026/poster/150763)
+
+[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)

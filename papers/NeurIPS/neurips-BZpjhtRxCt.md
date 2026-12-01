@@ -1,0 +1,13 @@
+# AgenticVBench: Can AI Agents Complete Real-World Video Production Tasks?
+
+NeurIPS 2026 · 评测与数据 · 摘要阅读 · 工具、应用与工作流
+
+作者：Zongheng Cao, Yi Zheng, Xinyu Hu
+
+## 论文总结
+
+AgenticVBench 依据 20 名业界专家的工作构建四类、共 100 项视频后期任务，评估实际制作能力。
+
+[会议论文页](https://neurips.cc/virtual/2026/poster/139672)
+
+[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)

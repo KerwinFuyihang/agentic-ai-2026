@@ -1,0 +1,13 @@
+# Zero-source LLM Hallucination Detection with Human-like Criteria Probing
+
+ICML 2026 · 主轨 · 摘要阅读 · 安全、隐私与行为监督
+
+作者：Jiahao Yang, Shuhai Zhang, Hailong Kang, Feng Liu, Qi Chen, Mingkui Tan
+
+## 论文总结
+
+HCPD 只看问题和回答，由模型分解判断标准、加权评分并聚合多次判断，用于无外部资料情况下的幻觉识别。
+
+[会议论文页](https://proceedings.mlr.press/v306/yang26dk.html)
+
+[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)

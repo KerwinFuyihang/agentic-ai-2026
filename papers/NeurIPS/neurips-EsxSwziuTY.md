@@ -1,0 +1,13 @@
+# StreamPI: Streaming Multimodal Temporal Modeling for Vision-Language-Action Models
+
+NeurIPS 2026 · 主轨 · 摘要阅读 · 具身行动与多模态感知
+
+作者：Zhe Liu, Jinghua Hou, Yuxiang Lu, Zhenya YANG, Xianzhe Fan, Junwei Luo, Junyi Li, Ruihua Han, Zhi Hou, Hengshuang Zhao
+
+## 论文总结
+
+StreamPI 不增加参数，为单帧 VLA 加入流式时间建模，并用随机帧间隔训练以接近真实异步执行。
+
+[会议论文页](https://neurips.cc/virtual/2026/poster/154290)
+
+[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)

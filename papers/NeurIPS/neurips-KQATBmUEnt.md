@@ -1,0 +1,13 @@
+# MAD-Bench: How Do Multimodal Agents Deceive You?
+
+NeurIPS 2026 · 评测与数据 · 摘要阅读 · 安全、隐私与行为监督
+
+作者：Hao Gu, Mingli Song, Jiacong Hu
+
+## 论文总结
+
+MAD-Bench 用 360 项沙箱任务研究多模态助手在证据冲突、模态不同步等条件下，其对用户的陈述和实际执行何时分离。
+
+[会议论文页](https://neurips.cc/virtual/2026/poster/139531)
+
+[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)

@@ -1,0 +1,13 @@
+# SkillForge: Co-Evolving Skills and Agents via Dynamic Skill Lifecycles
+
+NeurIPS 2026 · 主轨 · 摘要阅读 · 训练、适应与泛化
+
+作者：Yuyao Ge, Yiwei Wang, Yuchen He, Baolong Bi, Lingrui Mei, Jiayu Yao, Lizhe Chen, Shenghua Liu
+
+## 论文总结
+
+SkillForge 让技能依使用效果在试用、启用、稳定和退役之间变动，训练时同步更新代理与技能库。
+
+[会议论文页](https://neurips.cc/virtual/2026/poster/151649)
+
+[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)

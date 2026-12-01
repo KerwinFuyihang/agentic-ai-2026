@@ -1,0 +1,13 @@
+# Skill-Inject: Measuring Agent Vulnerability to Skill File Attacks
+
+NeurIPS 2026 · 评测与数据 · 摘要阅读 · 安全、隐私与行为监督
+
+作者：David Schmotz, Luca Beurer-Kellner, Sahar Abdelnabi, Maksym Andriushchenko
+
+## 论文总结
+
+Skill-Inject 用 221 组技能与任务配对，评价第三方技能给智能体带来的非预期行为。
+
+[会议论文页](https://neurips.cc/virtual/2026/poster/139261)
+
+[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)

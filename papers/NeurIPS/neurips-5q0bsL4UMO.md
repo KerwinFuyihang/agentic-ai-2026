@@ -1,0 +1,13 @@
+# PatchScout: Thematic Web Data Collection via Information Foraging
+
+NeurIPS 2026 · 主轨 · 摘要阅读 · 搜索与外部证据
+
+作者：Michael West, Eduard Dragut
+
+## 论文总结
+
+PatchScout 在固定预算下决定继续探索当前网页主题区域，还是转向新的区域。四个实时主题中改善收集量与域名覆盖。
+
+[会议论文页](https://neurips.cc/virtual/2026/poster/155418)
+
+[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)

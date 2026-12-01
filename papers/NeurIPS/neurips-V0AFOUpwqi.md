@@ -1,0 +1,13 @@
+# Agent-ToM: Learning to Monitor Autonomous LLM Agents via Theory-of-Mind Reasoning
+
+NeurIPS 2026 · 主轨 · 摘要阅读 · 安全、隐私与行为监督
+
+作者：Nesreen Ahmed, Nima Nafisi
+
+## 论文总结
+
+Agent-ToM 以行动者的潜在意图为线索监测自主智能体，在作者的评估中改善了告警的精确率与召回率平衡。
+
+[会议论文页](https://neurips.cc/virtual/2026/poster/152173)
+
+[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
