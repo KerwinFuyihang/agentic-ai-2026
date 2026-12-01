@@ -10,4 +10,5 @@ BiasBusters 给模型多个功能等价工具，发现查询与元数据的语�
 
 [会议论文页](https://proceedings.iclr.cc/paper_files/paper/2026/hash/a79875cc0d046ce7ce65f03f3affaa9e-Abstract-Conference.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/tools-and-workflows.md) · [ICLR 论文 / papers](README.md)

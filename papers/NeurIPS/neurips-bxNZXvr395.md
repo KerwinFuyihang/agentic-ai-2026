@@ -10,4 +10,5 @@ IRR-Drive 用文字与俯视场景表示反查初始驾驶意图，再按场景�
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/151227)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/planning-and-action.md) · [NeurIPS 论文 / papers](README.md)

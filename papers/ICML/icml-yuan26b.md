@@ -10,4 +10,5 @@ SP-Mind 编排从多重组织图像到表型分析的软件步骤，SP-Bench 涵
 
 [会议论文页](https://proceedings.mlr.press/v306/yuan26b.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/scientific-research.md) · [ICML 论文 / papers](README.md)

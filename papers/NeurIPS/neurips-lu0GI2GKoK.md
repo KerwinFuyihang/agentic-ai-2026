@@ -10,4 +10,5 @@ SAPO 在每个决策步骤按当前观察检索技能，报告在 ALFWorld 达 9
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/149959)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/training-and-generalization.md) · [NeurIPS 论文 / papers](README.md)

@@ -10,4 +10,5 @@ EvoMAS 由元控制器从进化搜索的成败中修改启发式规则，使工�
 
 [会议论文页](https://proceedings.mlr.press/v306/wei26m.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/search-and-evidence.md) · [ICML 论文 / papers](README.md)

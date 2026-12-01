@@ -10,4 +10,5 @@ ArenaRL 用同组候选的锦标赛式相对排名训练开放任务智能体，
 
 [会议论文页](https://proceedings.mlr.press/v306/zhang26r.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/training-and-generalization.md) · [ICML 论文 / papers](README.md)

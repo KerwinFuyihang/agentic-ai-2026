@@ -10,4 +10,5 @@ FALCON 从 RGB 提取三维先验，在动作头接入空间信息，也能使�
 
 [会议论文页](https://proceedings.iclr.cc/paper_files/paper/2026/hash/3cbe9fcdccb2399bcd6e6d01cbcae1fd-Abstract-Conference.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/embodied-action.md) · [ICLR 论文 / papers](README.md)

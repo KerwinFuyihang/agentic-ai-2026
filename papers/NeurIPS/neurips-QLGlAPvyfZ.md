@@ -10,4 +10,5 @@ SKIM 在语法受限生成中区分决定动作、规定格式与上下文的词
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/152785)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/inference-and-systems.md) · [NeurIPS 论文 / papers](README.md)

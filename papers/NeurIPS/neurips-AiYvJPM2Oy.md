@@ -10,4 +10,5 @@ CDWM 只预测动作改变的实体、属性和关系，并为可逆性、代价
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/154820)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/planning-and-action.md) · [NeurIPS 论文 / papers](README.md)

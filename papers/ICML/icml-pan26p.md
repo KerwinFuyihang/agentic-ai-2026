@@ -10,4 +10,5 @@ AdvEvo-MARL 将团队任务表现和防护能力一同纳入训练，研究降�
 
 [会议论文页](https://proceedings.mlr.press/v306/pan26p.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/safety-and-privacy.md) · [ICML 论文 / papers](README.md)

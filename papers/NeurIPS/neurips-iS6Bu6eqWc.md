@@ -10,4 +10,5 @@ SpecHop 在主工具完成前提前猜测后续检索，并要求最后轨迹与
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/150381)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/search-and-evidence.md) · [NeurIPS 论文 / papers](README.md)

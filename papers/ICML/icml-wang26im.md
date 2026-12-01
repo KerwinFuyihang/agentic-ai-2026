@@ -10,4 +10,5 @@ A-MPQC 为网页和广告设计规划多轮提问，并在收到回答后重新�
 
 [会议论文页](https://proceedings.mlr.press/v306/wang26im.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/human-agent-collaboration.md) · [ICML 论文 / papers](README.md)

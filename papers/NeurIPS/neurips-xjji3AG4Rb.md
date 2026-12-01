@@ -10,4 +10,5 @@ AURA 将摄影修图组织成可自主判断和调整的流程，作者用自动
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/148451)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/tools-and-workflows.md) · [NeurIPS 论文 / papers](README.md)

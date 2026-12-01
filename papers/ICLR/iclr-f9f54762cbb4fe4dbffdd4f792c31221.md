@@ -10,4 +10,5 @@ Cyber-Zero 研究在缺少实际运行环境时得到的训练经历，能否改
 
 [会议目录](https://proceedings.iclr.cc/paper_files/paper/2026)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/safety-and-privacy.md) · [ICLR 论文 / papers](README.md)

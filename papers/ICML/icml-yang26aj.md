@@ -10,4 +10,5 @@ PA-MoE 用轻量路由器推断交互所处阶段，再选择相应专家，为�
 
 [会议论文页](https://proceedings.mlr.press/v306/yang26aj.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/training-and-generalization.md) · [ICML 论文 / papers](README.md)

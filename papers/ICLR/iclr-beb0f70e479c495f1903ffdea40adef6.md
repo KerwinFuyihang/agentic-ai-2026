@@ -10,4 +10,5 @@ ViMo 根据操作预测手机应用下一屏图像，并用符号占位保存屏
 
 [会议论文页](https://proceedings.iclr.cc/paper_files/paper/2026/hash/beb0f70e479c495f1903ffdea40adef6-Abstract-Conference.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/embodied-action.md) · [ICLR 论文 / papers](README.md)

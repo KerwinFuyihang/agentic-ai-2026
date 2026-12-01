@@ -10,4 +10,5 @@ SAM-Veteran 让多模态模型先为 SAM 提供边界框，再根据分割掩码
 
 [会议论文页](https://proceedings.iclr.cc/paper_files/paper/2026/hash/eb115a5de129c1b34c30dc5ee72c2ec7-Abstract-Conference.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/embodied-action.md) · [ICLR 论文 / papers](README.md)

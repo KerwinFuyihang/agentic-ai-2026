@@ -10,4 +10,5 @@ HeraSys 协调并发语言模型工作流的资源、批处理和流水线，降
 
 [会议论文页](https://proceedings.mlr.press/v306/li26fz.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/inference-and-systems.md) · [ICML 论文 / papers](README.md)

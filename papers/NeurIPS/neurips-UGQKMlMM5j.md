@@ -10,4 +10,5 @@ SelfCritic-VLA 训练时用语言批评改进驾驶轨迹，推理时仍单阶�
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/152280)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/embodied-action.md) · [NeurIPS 论文 / papers](README.md)

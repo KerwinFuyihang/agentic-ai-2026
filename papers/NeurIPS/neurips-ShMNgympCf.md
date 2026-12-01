@@ -10,4 +10,5 @@ Fisher-R1 要求系统根据假设与数据选择统计方法、计算 p 值并�
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/152494)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/scientific-research.md) · [NeurIPS 论文 / papers](README.md)

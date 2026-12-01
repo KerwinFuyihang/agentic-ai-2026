@@ -10,4 +10,5 @@ TVCACHE 对训练轨迹的完整工具调用前缀执行匹配，复用已取得
 
 [会议论文页](https://proceedings.mlr.press/v306/kumar26d.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/inference-and-systems.md) · [ICML 论文 / papers](README.md)

@@ -10,4 +10,5 @@ LogT 用自动流程合成含逻辑线索的视觉搜索题与放大操作轨迹
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/155728)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/embodied-action.md) · [NeurIPS 论文 / papers](README.md)

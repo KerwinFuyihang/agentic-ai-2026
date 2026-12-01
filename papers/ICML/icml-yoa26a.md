@@ -10,4 +10,5 @@ LASE 以领衔模型的置信状态决定是否请其他成员参与讨论，希
 
 [会议论文页](https://proceedings.mlr.press/v306/yoa26a.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/multi-agent-cooperation.md) · [ICML 论文 / papers](README.md)

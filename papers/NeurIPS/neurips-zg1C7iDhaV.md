@@ -10,4 +10,5 @@ VisionCreator-S1 将技能库与生成策略放在嵌套强化学习中，三个
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/148183)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/embodied-action.md) · [NeurIPS 论文 / papers](README.md)

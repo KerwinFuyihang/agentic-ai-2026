@@ -10,4 +10,5 @@ L2S 将复杂机器人任务的自然语言描述拆为可复用子任务，并�
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/149110)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/embodied-action.md) · [NeurIPS 论文 / papers](README.md)

@@ -10,4 +10,5 @@ STAR 把多轮对话的历史当作会变化的状态，用以测量同一模型
 
 [会议论文页](https://proceedings.mlr.press/v306/li26jo.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/safety-and-privacy.md) · [ICML 论文 / papers](README.md)

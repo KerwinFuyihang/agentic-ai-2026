@@ -10,4 +10,5 @@ FASD 将多智能体讨论图与 FPGA 加速协同设计，论文报告图规模
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/148285)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/inference-and-systems.md) · [NeurIPS 论文 / papers](README.md)

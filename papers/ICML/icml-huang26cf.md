@@ -10,4 +10,5 @@ TableAgent-Bench 以中英文复杂多表任务考查主动获取信息的过程
 
 [会议论文页](https://proceedings.mlr.press/v306/huang26cf.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/tools-and-workflows.md) · [ICML 论文 / papers](README.md)

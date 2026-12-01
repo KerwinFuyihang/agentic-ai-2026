@@ -10,4 +10,5 @@ MARBLE 用魔方、迷宫与方块三个环境测试将视觉转成空间状态�
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/139520)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/evaluation-and-study-design.md) · [NeurIPS 论文 / papers](README.md)

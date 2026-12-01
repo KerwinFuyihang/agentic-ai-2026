@@ -10,4 +10,5 @@ UniT 用视觉锚点把人和人形机器人的运动编码到同一潜在动作
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/148811)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/embodied-action.md) · [NeurIPS 论文 / papers](README.md)

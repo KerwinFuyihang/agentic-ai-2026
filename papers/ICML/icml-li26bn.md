@@ -10,4 +10,5 @@ H-EPM 将以往成功事件与可复用步骤结合，在推理和训练中利�
 
 [会议论文页](https://proceedings.mlr.press/v306/li26bn.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/memory-and-context.md) · [ICML 论文 / papers](README.md)

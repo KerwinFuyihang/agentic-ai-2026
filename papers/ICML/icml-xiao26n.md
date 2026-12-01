@@ -10,4 +10,5 @@ AIR 把智能体安全扩展到事故后的检测、修复和清理。三项指�
 
 [会议论文页](https://proceedings.mlr.press/v306/xiao26n.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/evaluation-and-study-design.md) · [ICML 论文 / papers](README.md)

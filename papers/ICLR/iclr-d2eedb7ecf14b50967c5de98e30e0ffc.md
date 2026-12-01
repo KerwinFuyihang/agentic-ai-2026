@@ -10,4 +10,5 @@ FSD 先对空间关系进行推理，再将生成的中间表示用于操作。�
 
 [会议论文页](https://proceedings.iclr.cc/paper_files/paper/2026/hash/d2eedb7ecf14b50967c5de98e30e0ffc-Abstract-Conference.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/embodied-action.md) · [ICLR 论文 / papers](README.md)

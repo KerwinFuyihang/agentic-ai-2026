@@ -10,4 +10,5 @@ ProAct-75 跨协助、维护和安全监测评估主动行动。ProAct-Helper �
 
 [会议论文页](https://proceedings.mlr.press/v306/zhu26bj.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/evaluation-and-study-design.md) · [ICML 论文 / papers](README.md)

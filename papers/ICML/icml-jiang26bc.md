@@ -10,4 +10,5 @@ Thought-Aligner 在行动执行前检查和修正代理的中间推理，是可�
 
 [会议论文页](https://proceedings.mlr.press/v306/jiang26bc.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/safety-and-privacy.md) · [ICML 论文 / papers](README.md)

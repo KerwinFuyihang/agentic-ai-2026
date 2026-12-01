@@ -10,4 +10,5 @@ JitRL 在不更新模型权重的情况下利用测试期交互改善策略。�
 
 [会议论文页](https://proceedings.mlr.press/v306/li26cv.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/training-and-generalization.md) · [ICML 论文 / papers](README.md)

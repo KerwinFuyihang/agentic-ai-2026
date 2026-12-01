@@ -10,4 +10,5 @@ HABIT 收录逾一万段有人在场的机器人示范，覆盖合作、共享�
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/139828)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/human-agent-collaboration.md) · [NeurIPS 论文 / papers](README.md)

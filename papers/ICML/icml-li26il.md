@@ -10,4 +10,5 @@ ALSO 用交互历史训练轻量回报预测器，帮助社交代理在多轮交
 
 [会议论文页](https://proceedings.mlr.press/v306/li26il.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/multi-agent-cooperation.md) · [ICML 论文 / papers](README.md)

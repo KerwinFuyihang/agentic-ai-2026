@@ -10,4 +10,5 @@ MARSHAL 在合作游戏和竞争游戏中让语言模型自我对弈。作者观
 
 [会议论文页](https://proceedings.iclr.cc/paper_files/paper/2026/hash/0b1b52b624ce69e0241eac91f8df0bce-Abstract-Conference.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/multi-agent-cooperation.md) · [ICLR 论文 / papers](README.md)

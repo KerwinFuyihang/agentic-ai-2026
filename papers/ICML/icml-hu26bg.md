@@ -10,4 +10,5 @@ EvoMAS 将代理组织形式当作结构化配置来生成和优化，并在软�
 
 [会议论文页](https://proceedings.mlr.press/v306/hu26bg.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/multi-agent-cooperation.md) · [ICML 论文 / papers](README.md)

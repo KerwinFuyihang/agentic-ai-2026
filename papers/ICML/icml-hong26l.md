@@ -10,4 +10,5 @@ MASPOB 将有限预算下的多代理提示优化建模为多臂老虎机问题�
 
 [会议论文页](https://proceedings.mlr.press/v306/hong26l.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/multi-agent-cooperation.md) · [ICML 论文 / papers](README.md)

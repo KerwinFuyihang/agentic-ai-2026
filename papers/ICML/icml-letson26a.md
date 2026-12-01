@@ -10,4 +10,5 @@ SorryDB 从 78 个真实 Lean 项目持续抽取未完成证明。对 1,000 项�
 
 [会议论文页](https://proceedings.mlr.press/v306/letson26a.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/scientific-research.md) · [ICML 论文 / papers](README.md)

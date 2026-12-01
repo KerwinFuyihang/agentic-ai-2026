@@ -2,13 +2,13 @@
 
 [EN](README.md) · [CN](README.zh-CN.md)
 
-This collection documents **2,210 papers** on agentic AI from ICLR, ICML and NeurIPS 2026. Each entry provides a Chinese summary and a conference source. The bilingual report compiles results with their evaluation settings, baselines, and scoring criteria. [English report](research-report.en.md) · [中文报告](research-report.md)
+Browse **2,210 papers** on agentic AI from ICLR, ICML and NeurIPS 2026. Each paper has a Chinese summary and an official source.
 
-| Resource | Contents |
-|---|---|
-| [Paper catalog](catalog.en.md) | English paper titles grouped by topic with links to Chinese summaries |
-| [Paper index](index.csv) | Authors, venues, tracks, topics, reading depth, and official sources |
-| [Screening log](screening.csv) | All conference records and their inclusion status |
+- Browse 14 topics, including memory, multi-agent cooperation, and evaluation. [Browse by topic](catalog.en.md)
+- Look up an English title by its first letter. [Browse by venue](papers/README.md) · [ICLR](papers/ICLR/README.md) · [ICML](papers/ICML/README.md) · [NeurIPS](papers/NeurIPS/README.md)
+- Find the 42 Chinese summaries based on full papers. [Full-text notes](catalog/full-text.md)
+- Compare reported results, evaluation settings, and baselines. [English report](research-report.en.md) · [中文报告](research-report.md)
+- Download a spreadsheet to filter by author, title, venue, topic, or reading depth. [English CSV](index.en.csv) · [中文 CSV](index.csv)
 
 ## Coverage
 
@@ -33,11 +33,9 @@ ICLR records come from its published proceedings. ICML records come from PMLR vo
 - **Depth.** Each summary describes the authors’ research question, method or reported results. Full-text summaries identify the experimental setting and relevant figures, tables or sections. Some NeurIPS notes use a public author manuscript matched by title and authors. Each identifies the version read. Numerical results come from the papers’ original experiments, without independent reruns.
 - **Audit.** Checks covered the correspondence between papers and notes, the report’s internal links and the denominators behind numerical claims. Two non-overlapping, stratified samples totaling 90 abstract-based notes were checked against official abstracts. This corrected descriptions of experimental conditions, metrics and wording. The samples balanced venues and topics, so they do not estimate a corpus-wide error rate or the field’s coverage.
 
-## Find a paper or suggest a correction
+## Suggest a correction
 
-The [English catalog](catalog.en.md) and [Chinese catalog](catalog.md) group papers by topic and link to the individual Chinese notes. Full-text notes come first within each group. The [paper index](index.csv) has one row per included paper. Its columns use Chinese labels, including `英文题名` (English title), `主题` (topic), `阅读深度` (reading depth), `笔记路径` (note path) and `会议来源` (official source). The depth values are `全文精读` (full text) and `摘要阅读` (abstract). The [screening log](screening.csv) also uses Chinese labels and includes both selected and excluded papers.
-
-The [individual notes](papers/) are organized by venue. Keep the directory structure when reading a local copy so the links work. To flag a missing paper, a misread result or a broken link, see the [contribution guide](CONTRIBUTING.md).
+Share a paper we missed, a correction, or a broken link. Include the English title or paper ID when available. [Contribution guide](CONTRIBUTING.md) · [Open an issue](https://github.com/KerwinFuyihang/agentic-ai-2026/issues/new/choose)
 
 ## Provenance and citation
 

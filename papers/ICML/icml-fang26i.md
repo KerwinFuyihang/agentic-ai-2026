@@ -10,4 +10,5 @@ MINT 用符号树表示规划所缺的信息，以自博弈优化提问。在三
 
 [会议论文页](https://proceedings.mlr.press/v306/fang26i.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/human-agent-collaboration.md) · [ICML 论文 / papers](README.md)

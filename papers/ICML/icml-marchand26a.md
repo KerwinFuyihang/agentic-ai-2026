@@ -10,4 +10,5 @@ SandboxEscapeBench 在受控条件下评估执行环境作为代理安全边界�
 
 [会议目录](https://proceedings.mlr.press/v306/)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/safety-and-privacy.md) · [ICML 论文 / papers](README.md)

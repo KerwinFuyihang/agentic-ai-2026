@@ -10,4 +10,5 @@ ASH 从带噪的未标注网络视频习得长程策略，减少对专家动作�
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/152698)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/embodied-action.md) · [NeurIPS 论文 / papers](README.md)

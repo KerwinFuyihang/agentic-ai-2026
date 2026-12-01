@@ -10,4 +10,5 @@ LitReview Arena 由熟悉主题的专家对匿名综述做配对比较，收集�
 
 [会议论文页](https://proceedings.mlr.press/v306/zhao26e.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/scientific-research.md) · [ICML 论文 / papers](README.md)

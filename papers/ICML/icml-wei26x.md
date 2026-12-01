@@ -10,4 +10,5 @@ Self-play SWE-RL 让模型从真实仓库自行形成训练经历。在 SWE-benc
 
 [会议论文页](https://proceedings.mlr.press/v306/wei26x.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/software-engineering.md) · [ICML 论文 / papers](README.md)

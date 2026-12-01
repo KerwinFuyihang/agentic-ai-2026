@@ -10,4 +10,5 @@ TACO 从终端操作轨迹中归纳并复用观测压缩规则，使命令行智
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/153290)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/memory-and-context.md) · [NeurIPS 论文 / papers](README.md)

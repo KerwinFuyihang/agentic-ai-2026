@@ -1,0 +1,101 @@
+# ICML 2026 · A–B
+
+[Venue index / 会议题名索引](../../../papers/ICML/README.md)
+
+**A–B** · [C–F](c-f.md) · [G–L](g-l.md) · [M–P](m-p.md) · [Q–S](q-s.md) · [T–Z](t-z.md) · [Numbers and other characters / 数字及其他字符](other.md)
+
+| Paper (Chinese summary) / 论文（中文总结） | Based on / 总结依据 | Official source / 官方来源 |
+| --- | --- | --- |
+| [ABC-Bench: An Agentic Bio-Capabilities Benchmark for Biosecurity](../../../papers/ICML/icml-liu26cy.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/liu26cy.html>) |
+| [A Behavioural and Representational Evaluation of Goal-Directedness in Language Model Agents](../../../papers/ICML/icml-arghal26a.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/arghal26a.html>) |
+| [ABSINT-AI: Agentic Heap Abstractions for Abstract Interpretation](../../../papers/ICML/icml-wang26ge.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/wang26ge.html>) |
+| [ACON: Optimizing Context Compression for Long-horizon LLM Agents](../../../papers/ICML/icml-kang26b.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/kang26b.html>) |
+| [Active Exploring like a Pigeon: Reinforcing Spatial Reasoning via Agentic Vision-Language Models](../../../papers/ICML/icml-deng26x.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/deng26x.html>) |
+| [ACTIVE-o3 : Empowering MLLMs with Active Perception via Pure Reinforcement Learning](../../../papers/ICML/icml-zhu26bi.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/zhu26bi.html>) |
+| [AdaMEM: Test-Time Adaptive Memory for Language Agents](../../../papers/ICML/icml-zhang26cn.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/zhang26cn.html>) |
+| [AdaNav: Adaptive Reasoning with Uncertainty for Vision-Language Navigation](../../../papers/ICML/icml-ding26r.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/ding26r.html>) |
+| [ADEPT: RL-Aligned Agentic Decoding of Emotion via Evidence Probing Tools — From Consensus Learning to Ambiguity-Driven Emotion Reasoning](../../../papers/ICML/icml-sun26am.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/sun26am.html>) |
+| [A Diagnostic Study of Multi-Agent LLMs for Real-World Debates](../../../papers/ICML/icml-pitre26a.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/pitre26a.html>) |
+| [AD-MIR: Bridging the Gap from Perception to Persuasion in Advertising Video Understanding via Structured Reasoning](../../../papers/ICML/icml-xu26n.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/xu26n.html>) |
+| [AdvEvo-MARL: Shaping Internalized Safety through Adversarial Co-Evolution in Multi-Agent Reinforcement Learning](../../../papers/ICML/icml-pan26p.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/pan26p.html>) |
+| [A Generalist Pair-wise Progress Critic Model for Vision-Language-Action Robots](../../../papers/ICML/icml-zhang26if.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/zhang26if.html>) |
+| [Agent0-VL: Exploring Self-Evolving Agent for Tool-Integrated Vision-Language Reasoning](../../../papers/ICML/icml-liu26fa.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/liu26fa.html>) |
+| [AgentConductor: Topology Evolution for Multi-Agent Competition-Level Code Generation](../../../papers/ICML/icml-wang26fk.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/wang26fk.html>) |
+| [AgentExpt: Automating AI Experiment Design with LLM-based Resource Retrieval Agent](../../../papers/ICML/icml-li26cb.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/li26cb.html>) |
+| [AgentHijack: Benchmarking Computer Use Agent Robustness to Common Environment Corruptions](../../../papers/ICML/icml-sun26ba.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/sun26ba.html>) |
+| [Agentic Confidence Calibration](../../../papers/ICML/icml-zhang26gy.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/zhang26gy.html>) |
+| [Agentic Framework for Epidemiological Modeling](../../../papers/ICML/icml-datta26a.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/datta26a.html>) |
+| [Agentic Model Predictive Questioning Control in Visual Design](../../../papers/ICML/icml-wang26im.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/wang26im.html>) |
+| [Agentic Monte Carlo: Simulating Reinforcement Learning for Black-Box Agents](../../../papers/ICML/icml-hwang26i.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/hwang26i.html>) |
+| [Agentic Proposing: Enhancing Large language Model Reasoning via Compositional Skill Synthesis](../../../papers/ICML/icml-jiao26f.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/jiao26f.html>) |
+| [Agent JIT Compilation for Latency-Optimizing Web Agent Planning and Scheduling](../../../papers/ICML/icml-winston26b.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/winston26b.html>) |
+| [AgentLAB: Benchmarking LLM Agents against Long-Horizon Attacks](../../../papers/ICML/icml-jiang26as.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/jiang26as.html>) |
+| [Agent Learning via Early Experience](../../../papers/ICML/icml-zhang26m.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/zhang26m.html>) |
+| [AgentNoiseBench: Benchmarking Robustness of Tool-Using LLM Agents Under Noisy Condition](../../../papers/ICML/icml-wang26ab.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/wang26ab.html>) |
+| [Agent-Omit: Adaptive Context Omission for Efficient LLM Agents](../../../papers/ICML/icml-ning26a.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/ning26a.html>) |
+| [Agent Primitives: Reusable Latent Building Blocks for Multi-Agent Systems](../../../papers/ICML/icml-jin26c.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/jin26c.html>) |
+| [AgentSelect: Benchmark for Narrative Query-to-Agent Recommendation](../../../papers/ICML/icml-shi26ac.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/shi26ac.html>) |
+| [AgentSteerTTS: A Multi-Agent Closed-Loop Framework for Composite-Instruction Text-to-Speech](../../../papers/ICML/icml-kang26p.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/kang26p.html>) |
+| [AgentSuite: Toward More Reliable Agent Evaluation with a Component-Based Benchmark Auditing Pipeline](../../../papers/ICML/icml-suh26a.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/suh26a.html>) |
+| [AgentTailor: A Semantic-Aware LLM-Based Multi-Agent System with Actor-Critic Structure](../../../papers/ICML/icml-yang26bo.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/yang26bo.html>) |
+| [AgentVocab: Structure-Aware Vocabulary Adaptation for Efficient LLM Agents](../../../papers/ICML/icml-bian26c.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/bian26c.html>) |
+| [AgentWebBench: Benchmarking Multi-Agent Coordination in Agentic Web](../../../papers/ICML/icml-zhong26n.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/zhong26n.html>) |
+| [Agent World Model: Infinity Synthetic Environments for Agentic Reinforcement Learning](../../../papers/ICML/icml-wang26jh.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/wang26jh.html>) |
+| [AgentXRay: White-Boxing Agentic Systems via Workflow Reconstruction](../../../papers/ICML/icml-shi26af.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/shi26af.html>) |
+| [Agora: Toward Autonomous Bug Detection in Production-Level Consensus Protocols with LLM Agents](../../../papers/ICML/icml-liu26dw.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/liu26dw.html>) |
+| [AI4SLT: Empirical Processes in Lean 4 for Formal Statistical Learning Theory](../../../papers/ICML/icml-zhang26cd.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/zhang26cd.html>) |
+| [AIR: Improving Agent Safety through Incident Response](../../../papers/ICML/icml-xiao26n.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/xiao26n.html>) |
+| [AIR-VLA: Vision-Language-Action Systems for Aerial Manipulation](../../../papers/ICML/icml-sun26an.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/sun26an.html>) |
+| [ALSO: Adversarial Online Strategy Optimization for Social Agents](../../../papers/ICML/icml-li26il.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/li26il.html>) |
+| [AMA-Bench: Evaluating Long-Horizon Memory for Agentic Applications](../../../papers/ICML/icml-zhao26bs.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/zhao26bs.html>) |
+| [A-MemGuard: A Proactive Defense Framework For LLM-Based Agent Memory](../../../papers/ICML/icml-wei26ac.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/wei26ac.html>) |
+| [A Minimal Agent for Automated Theorem Proving](../../../papers/ICML/icml-requena26a.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/requena26a.html>) |
+| [AnalogVerifier: A Neuro-Symbolic Framework for Analog Circuit Verification](../../../papers/ICML/icml-liu26en.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/liu26en.html>) |
+| [ANCHOR: Automated Alignment Auditing for CLI Agents on Real-World Harm](../../../papers/ICML/icml-song26v.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/song26v.html>) |
+| [Anchored Self-Play for Code Repair](../../../papers/ICML/icml-choi26f.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/choi26f.html>) |
+| [A New Framework for Cybersecurity Refusals in AI Agents](../../../papers/ICML/icml-jones26a.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/jones26a.html>) |
+| [An Interactive Paradigm for Deep Research](../../../papers/ICML/icml-ai26a.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/ai26a.html>) |
+| [Any3D-VLA: Enhancing VLA Robustness via Diverse Point Clouds](../../../papers/ICML/icml-fan26b.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/fan26b.html>) |
+| [AOEB: Benchmarking Agent-Oriented Multimodal Embeddings](../../../papers/ICML/icml-zhang26hf.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/zhang26hf.html>) |
+| [AOrchestra: Automating Sub-Agent Creation for Agentic Orchestration](../../../papers/ICML/icml-ruan26e.md) | Full text / 全文 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/ruan26e.html>) |
+| [AppWorld-UL: Benchmarking Diverse Agent-User Interactions for Tool-Use](../../../papers/ICML/icml-chen26eg.md) | Full text / 全文 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/chen26eg.html>) |
+| [A Probabilistic Framework for LLM-Based Model Discovery](../../../papers/ICML/icml-wahl26a.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/wahl26a.html>) |
+| [Architecture Matters for Multi-Agent Security](../../../papers/ICML/icml-hagag26a.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/hagag26a.html>) |
+| [ArenaRL: Scaling RL for Open-Ended Agents via Tournament-based Relative Ranking](../../../papers/ICML/icml-zhang26r.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/zhang26r.html>) |
+| [Are Tools Always Beneficial? Learning to Invoke Tools Adaptively for Dual-Mode Multimodal LLM Reasoning](../../../papers/ICML/icml-ma26ay.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/ma26ay.html>) |
+| [Are Your Agents Upward Deceivers?](../../../papers/ICML/icml-guo26k.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/guo26k.html>) |
+| [ARLArena: A Unified Framework for Stable Agentic Reinforcement Learning](../../../papers/ICML/icml-wang26kv.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/wang26kv.html>) |
+| [Asking What Matters: Reward-Driven Clarification for Software Engineering Tasks](../../../papers/ICML/icml-vijayvargiya26a.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/vijayvargiya26a.html>) |
+| [A Tale of Two Graphs: Separating Knowledge Exploration from Outline Structure for Open-Ended Deep Research](../../../papers/ICML/icml-shi26n.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/shi26n.html>) |
+| [AtelierEval: Agentic Evaluation of Humans &amp; LLMs as Text-to-Image Prompters](../../../papers/ICML/icml-luo26k.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/luo26k.html>) |
+| [A Two-Tier Perspective on Inference-Time Parallelism in Multi-Agent LLM Systems](../../../papers/ICML/icml-xu26bb.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/xu26bb.html>) |
+| [AudioChat: Unified Audio Storytelling, Editing, and Understanding with Transfusion Forcing](../../../papers/ICML/icml-chen26dq.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/chen26dq.html>) |
+| [AuTAgent: A Reinforcement Learning Framework for Tool-Augmented Audio Reasoning](../../../papers/ICML/icml-tong26l.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/tong26l.html>) |
+| [AutoControl Arena: Synthesizing Executable Test Environments for Frontier AI Risk Evaluation](../../../papers/ICML/icml-li26dy.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/li26dy.html>) |
+| [Automatic Construction of Clinical Scoring Systems with LLM Agents](../../../papers/ICML/icml-estevez26a.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/estevez26a.html>) |
+| [AutoMat: Physics-Guided Agentic Reasoning for Solving Ill-Posed Inverse Microscopy Problems](../../../papers/ICML/icml-yang26bu.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/yang26bu.html>) |
+| [AutoMoT: A Unified Vision-Language-Action Model with Asynchronous Mixture -of-Transformers for End-to-End Autonomous Driving](../../../papers/ICML/icml-huang26cb.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/huang26cb.html>) |
+| [AutoMS: Multi-Agent Evolutionary Search for Cross-Physics Inverse Microstructure Design](../../../papers/ICML/icml-zhao26bh.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/zhao26bh.html>) |
+| [AutoRAS: Learning Robust Agentic Systems with Primitive Representations](../../../papers/ICML/icml-yue26d.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/yue26d.html>) |
+| [AutoRPA: Efficient GUI Automation through LLM-Driven Code Synthesis from Interactions](../../../papers/ICML/icml-chen26ar.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/chen26ar.html>) |
+| [AutoSizer: Automatic Sizing of Analog and Mixed-Signal Circuits via Large Language Model (LLM) Agents](../../../papers/ICML/icml-yu26aw.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/yu26aw.html>) |
+| [AutoTool: Dynamic Tool Selection and Integration for Agentic Reasoning](../../../papers/ICML/icml-zou26p.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/zou26p.html>) |
+| [AutoWebWorld: Synthesizing Infinite Verifiable Web Environments via Finite State Machines](../../../papers/ICML/icml-wu26ar.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/wu26ar.html>) |
+| [Backjump-on-Graph: Empowering Large Language Models with Reinforced Retrospective Exploration for Agentic Knowledge Graph Reasoning](../../../papers/ICML/icml-zhang26hh.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/zhang26hh.html>) |
+| [BEAR: Dissecting Embodied Abilities in Multimodal Language Models through Skill-level Evaluation and Diagnosis](../../../papers/ICML/icml-qi26p.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/qi26p.html>) |
+| [Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks](../../../papers/ICML/icml-he26am.md) | Full text / 全文 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/he26am.html>) |
+| [Beyond Correctness: Distance-Based Social Dynamics of Multi-Agent Debate](../../../papers/ICML/icml-ha26a.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/ha26a.html>) |
+| [Beyond Static Endpoints: Tool Programs as an Interface for Flexible Agentic Web Services](../../../papers/ICML/icml-liu26cb.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/liu26cb.html>) |
+| [Beyond Static Pipelines: Learning Dynamic Workflows for Text-to-SQL](../../../papers/ICML/icml-wang26eg.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/wang26eg.html>) |
+| [Beyond the Final Answer: Evaluating the Reasoning Trajectories of Tool-Augmented Agents](../../../papers/ICML/icml-kim26bg.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/kim26bg.html>) |
+| [Beyond Trajectory-Level Attribution: Graph-Based Credit Assignment for Agentic Reinforcement Learning](../../../papers/ICML/icml-cheng26e.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/cheng26e.html>) |
+| [BFCL Audio: An Audio Function Calling Evaluation for Large Language Models](../../../papers/ICML/icml-mao26b.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/mao26b.html>) |
+| [BFS-Prover-V2: Scaling up Multi-Turn Off-Policy RL and Multi-Agent Tree Search for LLM Step-Provers](../../../papers/ICML/icml-xin26d.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/xin26d.html>) |
+| [BioAgent Bench: An AI Agent Evaluation Suite for Bioinformatics](../../../papers/ICML/icml-fa26a.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/fa26a.html>) |
+| [BlitzRank: Principled Zero-shot Ranking Agents with Tournament Graphs](../../../papers/ICML/icml-agrawal26d.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/agrawal26d.html>) |
+| [BlueCodeAgent: A Blue Teaming Agent Powered by Automated Red Teaming for CodeGen AI](../../../papers/ICML/icml-guo26o.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/guo26o.html>) |
+| [BOOSTAPR: Boosting Automated Program Repair via Execution-Grounded Reinforcement Learning with Dual Reward Models](../../../papers/ICML/icml-li26gv.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/li26gv.html>) |
+| [Bootstrapped Exploration with Causal Reasoning: A Training Paradigm for Adaptive Forecasting Agent](../../../papers/ICML/icml-zeng26e.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/zeng26e.html>) |
+| [Bringing Code ALIVE: Optimizing Interactive Frontend Mini-Games via Automated Play and Reinforcement Learning at Scale](../../../papers/ICML/icml-zhang26ca.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/zhang26ca.html>) |
+| [Bring My Cup! Personalizing Vision-Language-Action Models with Visual Attentive Prompting](../../../papers/ICML/icml-lee26ax.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/lee26ax.html>) |
+| [BuildArena: A Physics-Aligned Interactive Benchmark of LLMs for Engineering Construction](../../../papers/ICML/icml-xia26d.md) | Abstract / 摘要 | [Paper record / 会议记录](<https://proceedings.mlr.press/v306/xia26d.html>) |

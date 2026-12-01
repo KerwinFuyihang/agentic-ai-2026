@@ -10,4 +10,5 @@ VideoSEG-O3 将视频目标定位分成多轮、由粗到细的时间与空间�
 
 [会议论文页](https://proceedings.mlr.press/v306/dai26j.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/embodied-action.md) · [ICML 论文 / papers](README.md)

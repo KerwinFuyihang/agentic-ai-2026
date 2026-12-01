@@ -10,4 +10,5 @@ TerminalTraj 以容器封装仓库、生成与环境对应的任务及可执行�
 
 [会议论文页](https://proceedings.mlr.press/v306/wu26ad.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/training-and-generalization.md) · [ICML 论文 / papers](README.md)

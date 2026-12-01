@@ -10,4 +10,5 @@ CLARITI 将问题对修复的信息价值、用户能否回答纳入奖励。8B 
 
 [会议论文页](https://proceedings.mlr.press/v306/vijayvargiya26a.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/human-agent-collaboration.md) · [ICML 论文 / papers](README.md)

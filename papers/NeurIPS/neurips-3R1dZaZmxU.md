@@ -10,4 +10,5 @@ MemSkill 把提取、合并和修剪记忆表示成可学习、可改写的操�
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/155719)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/memory-and-context.md) · [NeurIPS 论文 / papers](README.md)

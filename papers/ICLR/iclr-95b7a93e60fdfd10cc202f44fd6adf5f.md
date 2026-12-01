@@ -10,4 +10,5 @@ EAPrivacy 考查具身助手能否因地点或社会情境变化调整隐私判�
 
 [会议论文页](https://proceedings.iclr.cc/paper_files/paper/2026/hash/95b7a93e60fdfd10cc202f44fd6adf5f-Abstract-Conference.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/safety-and-privacy.md) · [ICLR 论文 / papers](README.md)

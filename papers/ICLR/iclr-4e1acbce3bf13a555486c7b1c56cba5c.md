@@ -10,4 +10,5 @@ PerfGuard 为视觉生成工具建立能力边界描述，让智能体据此选�
 
 [会议论文页](https://proceedings.iclr.cc/paper_files/paper/2026/hash/4e1acbce3bf13a555486c7b1c56cba5c-Abstract-Conference.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/tools-and-workflows.md) · [ICLR 论文 / papers](README.md)

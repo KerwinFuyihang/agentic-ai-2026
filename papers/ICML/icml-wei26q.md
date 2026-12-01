@@ -10,4 +10,5 @@ EvoC2F 将一部分工具编排编译成可复用程序，再用验证反馈更�
 
 [会议论文页](https://proceedings.mlr.press/v306/wei26q.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/tools-and-workflows.md) · [ICML 论文 / papers](README.md)

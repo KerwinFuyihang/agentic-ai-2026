@@ -10,4 +10,5 @@ ALIVE 自动试玩前端小游戏，以规划和 DOM 分析检查实际功能，
 
 [会议论文页](https://proceedings.mlr.press/v306/zhang26ca.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/software-engineering.md) · [ICML 论文 / papers](README.md)

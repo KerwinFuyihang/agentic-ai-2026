@@ -8,4 +8,5 @@ ICML 2026 · 主研究轨 · 阅读深度：全文。 [会议记录](https://pro
 
 PULSE 使用真实 OpenHands 会话及可选的人工评分，估计模型和产品设计变更与用户满意度的关系。约 1.5 万名用户贡献超过 3.6 万次会话，1,747 条轨迹收到评分。附录表 5 中，展示计划的相对满意度变化估计为 +3.1%，95% 区间为 +1.4% 至 +4.9%。仅用收到评分的样本时，该区间包含零。表 3 在七类任务上的两组探索性对照得到相关系数 0.66 和 −0.18。
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/human-agent-collaboration.md) · [ICML 论文 / papers](README.md)

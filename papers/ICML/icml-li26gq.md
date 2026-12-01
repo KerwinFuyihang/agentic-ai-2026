@@ -10,4 +10,5 @@ ReSeek 让搜索代理在单次任务中纠正错误路径，用文献事实是�
 
 [会议论文页](https://proceedings.mlr.press/v306/li26gq.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/search-and-evidence.md) · [ICML 论文 / papers](README.md)

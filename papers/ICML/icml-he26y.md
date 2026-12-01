@@ -10,4 +10,5 @@ SWE-Perf 提供真实仓库、性能相关测试、专家补丁和可执行环�
 
 [会议论文页](https://proceedings.mlr.press/v306/he26y.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/software-engineering.md) · [ICML 论文 / papers](README.md)

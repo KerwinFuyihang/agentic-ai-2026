@@ -10,4 +10,5 @@ TestExplora 考查代理主动在真实仓库中生成能够暴露未知缺陷�
 
 [会议论文页](https://proceedings.mlr.press/v306/liu26ct.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/software-engineering.md) · [ICML 论文 / papers](README.md)

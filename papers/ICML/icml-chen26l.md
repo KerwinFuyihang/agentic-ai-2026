@@ -10,4 +10,5 @@ CausalGame 让语言代理在交互游戏中推断因果结构，14 个设置引
 
 [会议论文页](https://proceedings.mlr.press/v306/chen26l.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/training-and-generalization.md) · [ICML 论文 / papers](README.md)

@@ -10,4 +10,5 @@ GUI-Spotlight 根据当前画面多轮调用专门工具逐步缩小搜索区域
 
 [会议论文页](https://proceedings.mlr.press/v306/lei26h.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/embodied-action.md) · [ICML 论文 / papers](README.md)

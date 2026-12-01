@@ -10,4 +10,5 @@ LakeQA 将找表与跨表推理放进百万级数据湖。七个前沿模型的�
 
 [会议论文页](https://proceedings.mlr.press/v306/wang26et.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/search-and-evidence.md) · [ICML 论文 / papers](README.md)

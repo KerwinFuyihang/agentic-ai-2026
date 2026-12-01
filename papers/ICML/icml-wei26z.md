@@ -10,4 +10,5 @@ ManiSoft 用软体连续机械臂检验视觉语言操控。三种策略在干�
 
 [会议论文页](https://proceedings.mlr.press/v306/wei26z.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/embodied-action.md) · [ICML 论文 / papers](README.md)

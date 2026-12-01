@@ -10,4 +10,5 @@ SWE-Protégé 训练小模型选择何时向专家求助，一种组合达 41.0%
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/155936)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/software-engineering.md) · [NeurIPS 论文 / papers](README.md)

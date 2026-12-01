@@ -10,4 +10,5 @@ TPS 用严格合宜评分规则评价各步对最终成功的概率预报。重�
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/155086)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/evaluation-and-study-design.md) · [NeurIPS 论文 / papers](README.md)

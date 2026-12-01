@@ -10,4 +10,5 @@ TraceTriage 只给各检查点当时已知的过程记录，评价后果延迟�
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/139848)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/planning-and-action.md) · [NeurIPS 论文 / papers](README.md)

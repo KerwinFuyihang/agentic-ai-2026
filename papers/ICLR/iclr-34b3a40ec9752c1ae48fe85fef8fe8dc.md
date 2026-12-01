@@ -10,4 +10,5 @@ ATPO 面向多轮问诊训练树状策略，并用不确定性剪枝控制搜索
 
 [会议论文页](https://proceedings.iclr.cc/paper_files/paper/2026/hash/34b3a40ec9752c1ae48fe85fef8fe8dc-Abstract-Conference.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/human-agent-collaboration.md) · [ICLR 论文 / papers](README.md)

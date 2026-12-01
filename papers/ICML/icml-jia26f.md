@@ -10,4 +10,5 @@ DriveWorld-VLA 在潜空间中联合场景演化建模与动作规划，利用�
 
 [会议论文页](https://proceedings.mlr.press/v306/jia26f.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/embodied-action.md) · [ICML 论文 / papers](README.md)

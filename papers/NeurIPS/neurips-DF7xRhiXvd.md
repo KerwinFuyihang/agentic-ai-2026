@@ -10,4 +10,5 @@ RAPO 通过角色资料引起的熵差调整策略更新，减少模型仅靠通
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/154485)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/human-agent-collaboration.md) · [NeurIPS 论文 / papers](README.md)

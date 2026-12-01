@@ -10,4 +10,5 @@ GraphFlow 用统一的原子操作图动态实例化代理工作流，并利用�
 
 [会议论文页](https://proceedings.mlr.press/v306/li26ig.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/inference-and-systems.md) · [ICML 论文 / papers](README.md)

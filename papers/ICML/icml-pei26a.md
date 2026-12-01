@@ -10,4 +10,5 @@ CLSR 让多个模型发明简洁符号系统，并在测试时按题路由组合
 
 [会议论文页](https://proceedings.mlr.press/v306/pei26a.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/multi-agent-cooperation.md) · [ICML 论文 / papers](README.md)

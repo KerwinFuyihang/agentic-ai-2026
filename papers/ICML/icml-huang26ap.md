@@ -10,4 +10,5 @@ ProFinR 汇集 528 个专家设计的金融推理问题，配套 13 类、53 个
 
 [会议论文页](https://proceedings.mlr.press/v306/huang26ap.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/tools-and-workflows.md) · [ICML 论文 / papers](README.md)

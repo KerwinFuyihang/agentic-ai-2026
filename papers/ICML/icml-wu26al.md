@@ -10,4 +10,5 @@ OpenAgent 将开放世界的差异拆成查询、行动、观察与领域变化�
 
 [会议论文页](https://proceedings.mlr.press/v306/wu26al.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/training-and-generalization.md) · [ICML 论文 / papers](README.md)

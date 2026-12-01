@@ -10,4 +10,5 @@ NS-VLA 在 VLA 中引入神经符号结构，少示范训练下提高两个 LIBE
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/149395)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/embodied-action.md) · [NeurIPS 论文 / papers](README.md)

@@ -10,4 +10,5 @@ SteER 随研究进程更新用户画像，权衡何时询问用户，并用对�
 
 [会议论文页](https://proceedings.mlr.press/v306/ai26a.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/human-agent-collaboration.md) · [ICML 论文 / papers](README.md)

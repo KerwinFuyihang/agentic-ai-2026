@@ -10,4 +10,5 @@ ICML 2026 · 主轨 · 摘要阅读 · 搜索与外部证据
 
 [会议论文页](https://proceedings.mlr.press/v306/deng26k.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/search-and-evidence.md) · [ICML 论文 / papers](README.md)

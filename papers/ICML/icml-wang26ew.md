@@ -10,4 +10,5 @@ MASPO 联合迭代修改多智能体系统中不同角色的提示，在六项�
 
 [会议论文页](https://proceedings.mlr.press/v306/wang26ew.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/multi-agent-cooperation.md) · [ICML 论文 / papers](README.md)

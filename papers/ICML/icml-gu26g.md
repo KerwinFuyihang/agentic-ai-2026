@@ -10,4 +10,5 @@ PIPE 改写工具接口形式，同时保持任务语义和执行行为。作者
 
 [会议论文页](https://proceedings.mlr.press/v306/gu26g.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/training-and-generalization.md) · [ICML 论文 / papers](README.md)

@@ -10,4 +10,5 @@ NSI 将交互痕迹归纳成带逻辑条件、可组合的程序，再在长程�
 
 [会议论文页](https://proceedings.mlr.press/v306/shao26i.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/training-and-generalization.md) · [ICML 论文 / papers](README.md)

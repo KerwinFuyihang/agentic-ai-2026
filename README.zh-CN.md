@@ -2,13 +2,13 @@
 
 [EN](README.md) · [CN](README.zh-CN.md)
 
-文集收录 ICLR、ICML 和 NeurIPS 2026 的 **2,210 篇 Agentic AI 相关论文**。每篇附中文总结和会议来源。中英文报告按主题汇总部分论文的评测设置、对照和报告结果。[中文综合报告](research-report.md) · [English report](research-report.en.md)
+文集收录 ICLR、ICML 和 NeurIPS 2026 的 **2,210 篇 Agentic AI 相关论文**。每篇附中文总结和官方来源。
 
-| 资料 | 内容 |
-|---|---|
-| [论文目录](catalog.md) | 按主题浏览论文英文原题及对应的中文总结 |
-| [论文索引](index.csv) | 会议、赛道、作者、主题、阅读深度及官方来源 |
-| [筛选记录](screening.csv) | 全部会议记录及纳入状态 |
+- 从记忆、多智能体协作、评测方法等 14 个主题开始找论文。[按主题浏览](catalog.md)
+- 在对应会议下按英文题名的首字母查找。[按会议浏览](papers/README.md) · [ICLR](papers/ICLR/README.md) · [ICML](papers/ICML/README.md) · [NeurIPS](papers/NeurIPS/README.md)
+- 集中查看 42 篇基于全文写的中文总结。[全文阅读笔记](catalog/full-text.md)
+- 查看各研究报告的结果、评测设置和对照。[中文综合报告](research-report.md) · [English report](research-report.en.md)
+- 下载表格，按作者、题名、会议、主题或阅读深度筛选。[中文 CSV](index.csv) · [English CSV](index.en.csv)
 
 ## 覆盖范围
 
@@ -33,11 +33,9 @@ ICLR 以正式论文集为准。ICML 取 PMLR 第 306 卷，包含只出版、�
 - **阅读深度。** 逐篇总结记录作者研究的问题、方法和报告的结果。全文总结注明实验条件和对应图表或章节。部分 NeurIPS 全文笔记使用按题名和作者匹配的作者公开稿，各篇注明版本。笔记中的数字来自原论文实验，本项目未重新运行实验。
 - **核对方法。** 检查了纳入项与笔记是否一一对应、综合报告的内部链接，以及实验数字使用的分母。另分两批抽查互不重叠的 90 篇摘要笔记，按官方摘要纠正实验条件、指标口径和个别措辞。抽样刻意均衡会议与主题，因此不适合推算整套笔记的错误率或整个领域的覆盖率。
 
-## 查找论文与提出更正
+## 提出更正
 
-[中文目录](catalog.md) 按主题分组，组内先列全文笔记。[论文索引](index.csv) 每行一篇纳入论文，保留英文原题与作者，会议、主题、细分主题、阅读深度、笔记路径及会议来源均可据列筛选。两个 CSV 都使用中文表头；[筛选记录](screening.csv) 另保留全部入选与排除记录。
-
-[逐篇中文笔记](papers/) 按会议存放。本地阅读时保留整个目录结构，便可在报告、索引和笔记之间跳转。若发现遗漏论文、实验结果解读有误或链接失效，可参阅[贡献指南](CONTRIBUTING.md)。
+发现漏收的论文、结果有误或链接失效，欢迎反馈。请尽量附上英文题名或论文 ID。[贡献指南](CONTRIBUTING.md) · [提交 issue](https://github.com/KerwinFuyihang/agentic-ai-2026/issues/new/choose)
 
 ## 来源与引用
 

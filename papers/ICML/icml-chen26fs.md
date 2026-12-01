@@ -10,4 +10,5 @@ CONCUR 发现长寿命代理会在批处理中途累积上下文，使缓存效�
 
 [会议论文页](https://proceedings.mlr.press/v306/chen26fs.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/multi-agent-cooperation.md) · [ICML 论文 / papers](README.md)

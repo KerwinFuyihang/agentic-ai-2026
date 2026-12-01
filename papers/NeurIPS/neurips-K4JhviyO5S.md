@@ -10,4 +10,5 @@ DOLORES 通过结构化元推理按任务生成运行框架，轨迹分析认为
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/153616)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/planning-and-action.md) · [NeurIPS 论文 / papers](README.md)

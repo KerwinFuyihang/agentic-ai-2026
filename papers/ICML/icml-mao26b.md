@@ -10,4 +10,5 @@ BFCL Audio 包含约 6,200 个经专家核查的任务，分别测先转写再�
 
 [会议论文页](https://proceedings.mlr.press/v306/mao26b.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/tools-and-workflows.md) · [ICML 论文 / papers](README.md)

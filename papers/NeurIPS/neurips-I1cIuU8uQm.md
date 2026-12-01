@@ -10,4 +10,5 @@ VersaCamVLA 将相机集合表示与动作学习分开，在新相机角度和�
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/153885)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/embodied-action.md) · [NeurIPS 论文 / papers](README.md)

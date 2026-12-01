@@ -10,4 +10,5 @@ EnsembleVLA 以能量函数整合不同视觉语言动作模型，在模拟和�
 
 [会议论文页](https://proceedings.mlr.press/v306/song26e.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/embodied-action.md) · [ICML 论文 / papers](README.md)

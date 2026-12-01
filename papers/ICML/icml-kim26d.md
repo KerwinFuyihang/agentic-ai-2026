@@ -10,4 +10,5 @@ Rule2DRC 包含 1,000 项芯片设计规则转脚本任务和 13,921 个评测�
 
 [会议论文页](https://proceedings.mlr.press/v306/kim26d.html)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/planning-and-action.md) · [ICML 论文 / papers](README.md)

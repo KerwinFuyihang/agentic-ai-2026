@@ -10,4 +10,5 @@ EVMbench 分别评估智能体发现智能合约问题和修补缺陷等能力�
 
 [会议目录](https://proceedings.mlr.press/v306/)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/safety-and-privacy.md) · [ICML 论文 / papers](README.md)

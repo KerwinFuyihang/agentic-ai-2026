@@ -10,4 +10,5 @@ MedMemoryBench 合成具有临床依据的长程健康交互，测试助手能�
 
 [会议论文页](https://neurips.cc/virtual/2026/poster/139145)
 
-[阅读入口](../../README.zh-CN.md) · [主题目录](../../catalog.md) · [EN home](../../README.md)
+<!-- Paper navigation -->
+[中文首页](../../README.zh-CN.md) · [EN home](../../README.md) · [所属主题 / Topic](../../catalog/topics/memory-and-context.md) · [NeurIPS 论文 / papers](README.md)
